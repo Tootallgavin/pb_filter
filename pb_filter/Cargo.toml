@@ -1,0 +1,11 @@
+[package]
+name = "pb_filter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+pb_filter_derive = { path = "../pb_filter_derive" }
+serde = { version = "1", features = ["derive"] }
+trybuild = "1"

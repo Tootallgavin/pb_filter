@@ -1,0 +1,7 @@
+error[E0609]: no field `secret` on type `SkippyFilter`
+  --> tests/ui/skip_field.rs:12:26
+   |
+12 |     let _ = SkippyFilter.secret.eq("x");
+   |                          ^^^^^^ unknown field
+   |
+   = note: available field is: `status`

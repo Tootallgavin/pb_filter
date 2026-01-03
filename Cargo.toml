@@ -1,0 +1,11 @@
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Gavin Stringfellow <StringfellowGavin@gmail.com>"]
+description = "A typed PocketBase filter DSL"
+
+
+[workspace]
+members = ["pb_filter", "pb_filter_derive"]
+resolver = "2"
+

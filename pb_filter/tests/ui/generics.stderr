@@ -1,0 +1,5 @@
+error: PbFilter does not support generics yet (keep model structs non-generic).
+ --> tests/ui/generics.rs:4:11
+  |
+4 | struct Gen<T> {
+  |           ^^^
